@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: CO2-Emission-Prediction-by-Vehicle
+Version: 1.0
+Author: Rajveer Singh
+License-File: LICENSE
+Requires-Dist: streamlit
+Requires-Dist: matplotlib
+Requires-Dist: seaborn
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: scikit-learn
+Dynamic: author
+Dynamic: license-file
+Dynamic: requires-dist
